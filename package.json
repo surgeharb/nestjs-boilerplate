@@ -23,7 +23,7 @@
     "restart": "git stash && git pull && npm i --production && npm run prestart:prod && pm2 restart api"
   },
   "dependencies": {
-    "@nestjs/common": "^6.8.0",
+    "@nestjs/common": "^12.7.6",
     "@nestjs/core": "^6.8.0",
     "@nestjs/jwt": "^6.1.1",
     "@nestjs/mongoose": "^6.1.2",
